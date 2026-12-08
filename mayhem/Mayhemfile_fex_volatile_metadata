@@ -1,0 +1,9 @@
+project: savantenvs/FEX
+target: fex-volatile-metadata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fex-volatile-metadata/testsuite
+cmds:
+  - cmd: /mayhem/fex_volatile_metadata
+    libfuzzer: true
+    timeout: 10

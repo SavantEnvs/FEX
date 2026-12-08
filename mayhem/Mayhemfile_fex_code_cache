@@ -1,0 +1,9 @@
+project: savantenvs/FEX
+target: fex-code-cache
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fex-code-cache/testsuite
+cmds:
+  - cmd: /mayhem/fex_code_cache
+    libfuzzer: true
+    timeout: 10

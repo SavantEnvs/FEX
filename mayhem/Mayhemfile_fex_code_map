@@ -1,0 +1,9 @@
+project: savantenvs/FEX
+target: fex-code-map
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fex-code-map/testsuite
+cmds:
+  - cmd: /mayhem/fex_code_map
+    libfuzzer: true
+    timeout: 10
