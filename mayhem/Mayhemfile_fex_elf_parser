@@ -1,0 +1,9 @@
+project: savantenvs/FEX
+target: fex-elf-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fex-elf-parser/testsuite
+cmds:
+  - cmd: /mayhem/fex_elf_parser
+    libfuzzer: true
+    timeout: 10
